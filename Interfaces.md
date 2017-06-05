@@ -1,3 +1,6 @@
+* [SnotifyConfig ](#snotifyconfig)
+* [SnotifyOptions](#snotifyoptions)
+
 ## SnotifyConfig 
 
 > ## timeout  
@@ -47,3 +50,33 @@
 > **Description:** Toast body maximum length
 
 ***
+## SnotifyOptions
+
+> ## maxOnScreen
+> **Type:** `Number`  
+> **Default:** `8`  
+> **Description:** Max toast items on screen.  
+> For example you want to display 3 toasts max at the time. But for some purposes your system calls it 10 times.  
+> With this option, 3 toast will be shown. And after each of it will disappear, new toast from the queue will be shown.
+
+> ## newOnTop
+> **Type:** `Boolean`  
+> **Default:** `true`  
+> **Description:** Should new items come from top or bottom side.  
+> This option created for styling purposes.  
+> For example, if your toast position is TOP-RIGHT. It's not very nice, when items comes from top and pulls down all other toasts
+
+> ## position
+> **Type:** `SnotifyPosition`  
+> **Default:** `right_bottom`  
+> **Description:** Toasts position on screen
+
+> ## transition
+> **Type:** `Number`  
+> **Default:** `400`  
+> **Description:** Transition on toast show/hide animation
+
+> ## maxHeight
+> **Type:** `Number`  
+> **Default:** `300`  
+> **Description:** Toast maximum height in pixels
