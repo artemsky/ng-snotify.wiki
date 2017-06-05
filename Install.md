@@ -31,9 +31,6 @@ Add `app-snotify` component to you root component
 Now you should inject `SnotifyService`
 
 ```typescript
-import {Component, OnInit} from '@angular/core';
-
-// Import SnotifyService
 import {SnotifyService} from 'ng-snotify';
 
 @Component({
@@ -42,7 +39,6 @@ import {SnotifyService} from 'ng-snotify';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  // Inject SnotifyService
   constructor(private snotifyService: SnotifyService) {}
 }
 
