@@ -2,6 +2,8 @@
 * [Methods](#methods)
 * [Callbacks](#methods)
 * [Examples](#examples)
+* * [Toasts](#toasts-1)
+* * [Callbacks](#callbacks-1)
 ## Methods
 
 ### Toasts
@@ -133,4 +135,16 @@ this.snotifyService.confirm('Example title', 'Example body content', {
         {text: 'No', action: () => console.log('Clicked: No'), bold: true},
       ]
     });
+```
+
+### Callbacks
+
+```
+ this.snotifyService.onHoverEnter = (toast: SnotifyToast) => {
+    console.log('Hover enter', toast);
+ };
+
+ this.snotifyService.onHoverLeave = (toast: SnotifyToast) => {
+    console.log('Hover leave', toast);
+ };
 ```
