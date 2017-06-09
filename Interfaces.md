@@ -19,7 +19,7 @@
 **Description:** Enable/Disable progress bar. Disabled if timeout is 0.
 
 > ### type?
-**Type:** `SnotifyType`  
+**Type:** `[SnotifyType](https://github.com/artemsky/ng-snotify/wiki/Enums#snotifytype)`  
 **Default:**: Depends on toast type - success | async | error | etc...  
 **Description:** Type of toast, affects toast style. It's not recommended to change it.
 
@@ -34,7 +34,7 @@
 **Description:** Enable/Disable pause on mouse enter
 
 > ### buttons?
-**Type:** `[SnotifyButton, SnotifyButton] | [SnotifyButton]`  
+**Type:** `[[SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton), [SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton)] | [[SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton)]`  
 **Default:** `[ {text: 'Ok', action: null, bold: true}, {text: 'Cancel', action: null, bold: false} ]`  
 **Description:** Buttons config for Confirmation & Prompt types
 
@@ -72,7 +72,7 @@ This option created for styling purposes.
 For example, if your toast position is TOP-RIGHT. It's not very nice, when items comes from top and pulls down all other toasts
 
 > ### position?
-**Type:** `SnotifyPosition`  
+**Type:** `[SnotifyPosition](https://github.com/artemsky/ng-snotify/wiki/Enums#snotifyposition)`  
 **Default:** `right_bottom`  
 **Description:** Toasts position on screen
 
@@ -110,11 +110,11 @@ For example, if your toast position is TOP-RIGHT. It's not very nice, when items
 ## SnotifyInfo
 
 > ### action
-**Type:** `SnotifyAction`  
+**Type:** `[SnotifyAction](https://github.com/artemsky/ng-snotify/wiki/Enums#snotifyaction)`  
 **Description:** Toast lifecycle action (onInit, onDestroy, etc...)
 
 > ### toast
-**Type:** `SnotifyToast`  
+**Type:** `[SnotifyToast](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotify)`  
 **Description:** Toast which triggered this action
 
 ***
@@ -130,6 +130,8 @@ For example, if your toast position is TOP-RIGHT. It's not very nice, when items
 **Description:** Toast message
 
 > ### config?
-**Type:** `SnotifyConfig`  
+**Type:** `[SnotifyConfig](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifyconfig)`  
 **Description:** Toast configuration object
+
+**
 
