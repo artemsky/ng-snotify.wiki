@@ -68,6 +68,11 @@
 **Default:** `150`  
 **Description:** Toast body maximum length
 
+> ### icon?
+**Type:** `string`  
+**Default:** null 
+**Description:** Custom icon url/path.
+
 ***
 ## SnotifyOptions
 
