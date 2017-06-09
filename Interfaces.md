@@ -35,7 +35,21 @@
 
 > ### buttons?
 **Type:** [[SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton), [SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton)] | [[SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton)]  
-**Default:** `[ {text: 'Ok', action: null, bold: true}, {text: 'Cancel', action: null, bold: false} ]`  
+**Default:**  
+```
+[ 
+  {
+    text: 'Ok',
+    action: null,
+    bold: true
+  }, 
+  {
+    text: 'Cancel',
+    action: null,
+    bold: false
+  } 
+]
+```  
 **Description:** Buttons config for Confirmation & Prompt types
 
 
