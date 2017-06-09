@@ -4,6 +4,7 @@
 * [Examples](#examples)
 * * [Toasts](#toasts-1)
 * * [Callbacks](#callbacks-1)
+* * [Custom icon](#custom-icon)
 ## Methods
 
 ### Toasts
@@ -147,4 +148,28 @@ this.snotifyService.confirm('Example title', 'Example body content', {
  this.snotifyService.onHoverLeave = (toast: SnotifyToast) => {
     console.log('Hover leave', toast);
  };
+```
+
+### Custom icon
+Icon viewport is set to 48x48 pixels.
+```
+this.snotifyService.simple('Example title!', 'Example body content', {
+      timeout: 2000,
+      showProgressBar: false,
+      closeOnClick: true,
+      icon: 'assets/custom-svg.svg'
+    });
+```
+
+Of course you can pass an url, for example `http://placeholde.it/48x100` (this resource will generate us an image with 48x100 dimension).  
+And apply `object-fit` to `.snotify-icon` class in your styles
+
+`styles.css`
+```
+.snotify-icon {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-position: center;
+}
 ```
