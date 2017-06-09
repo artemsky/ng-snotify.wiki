@@ -70,7 +70,7 @@
 
 > ### icon?
 **Type:** `string`  
-**Default:** null 
+**Default:** null  
 **Description:** Custom icon url/path.
 
 ***
