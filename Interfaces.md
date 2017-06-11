@@ -36,7 +36,7 @@
 > ### buttons?
 **Type:** [[SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton), [SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton)] | [[SnotifyButton](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifybutton)]  
 **Default:**  
-```
+```typescript
 [ 
   {
     text: 'Ok',
