@@ -6,7 +6,7 @@
 
 ### Toasts
 #### Simple, Success, Info, Warning, Error
-```
+```typescript
 this.snotifyService.success('Example title!', 'Example body content', {
       timeout: 2000,
       showProgressBar: false,
@@ -20,7 +20,7 @@ this.snotifyService.success('Example title!', 'Example body content', {
 You should pass Promise or Observable of type SnotifyConfig to change some data or do some other actions  
 More information how to work with observables:  
 https://github.com/Reactive-Extensions/RxJS/blob/master/doc/api/core/operators/create.md
-```
+```typescript
 this.snotifyService.async('Example title', 'Example body content',
       Observable.create(observer => {
           setTimeout(() => {
@@ -59,7 +59,7 @@ this.snotifyService.async('Example title', 'Example body content',
 ```
 ###### Promise
 
-```
+```typescript
 this.snotifyService.async('Example title', 'Example body content',
       new Promise((resolve, reject) => {
         setTimeout(() => reject(), 1000);
@@ -69,7 +69,7 @@ this.snotifyService.async('Example title', 'Example body content',
 ```
 
 #### Prompt
-```
+```typescript
 const id = this.snotifyService.prompt('Example title', 'Example body content', {
       buttons: [
         {text: 'Yes', action: (text) => console.log('Pressed `Yes` button and text entered: ' + text), bold: false},
@@ -80,7 +80,7 @@ const id = this.snotifyService.prompt('Example title', 'Example body content', {
 ```
 
 #### Confirm
-```
+```typescript
 this.snotifyService.confirm('Example title', 'Example body content', {
       timeout: 5000,
       showProgressBar: true,
@@ -95,7 +95,7 @@ this.snotifyService.confirm('Example title', 'Example body content', {
 
 ### Callbacks
 
-```
+```typescript
  this.snotifyService.onHoverEnter = (toast: SnotifyToast) => {
     console.log('Hover enter', toast);
  };
@@ -107,7 +107,7 @@ this.snotifyService.confirm('Example title', 'Example body content', {
 
 ### Custom icon
 Icon viewport is set to 48x48 pixels.
-```
+```typescript
 this.snotifyService.simple('Example title!', 'Example body content', {
       timeout: 2000,
       showProgressBar: false,
@@ -120,7 +120,7 @@ Of course you can pass an url, for example `http://placeholde.it/48x100` (this r
 And apply `object-fit` to `.snotify-icon` class in your styles
 
 `styles.css`
-```
+```css
 .snotify-icon {
   object-fit: cover;
   width: 100%;
