@@ -6,7 +6,7 @@
 
 ## SnotifyAction
 
-```
+```typescript
   onInit = 3,
   beforeDestroy = 0,
   afterDestroy = 1,
@@ -17,7 +17,7 @@
 
 ## SnotifyPosition
 
-```
+```typescript
   left_top = 0,
   left_center = 1,
   left_bottom = 2,
@@ -33,7 +33,7 @@
 
 ## SnotifyType
 
-```
+```typescript
   SIMPLE,
   SUCCESS,
   ERROR,
