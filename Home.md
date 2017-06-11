@@ -6,5 +6,6 @@
 * [API](https://github.com/artemsky/ng-snotify/wiki/API)
 * [Enums](https://github.com/artemsky/ng-snotify/wiki/Enums)
 * [Interfaces](https://github.com/artemsky/ng-snotify/wiki/Interfaces)
+* [Custom Styling](https://github.com/artemsky/ng-snotify/wiki/Custom-Styling)
 * [Examples](https://github.com/artemsky/ng-snotify/wiki/Examples)
 
