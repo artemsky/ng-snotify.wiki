@@ -151,3 +151,7 @@ For example, if your toast position is TOP-RIGHT. It's not very nice, when items
 > ### config?
 **Type:** [SnotifyConfig](https://github.com/artemsky/ng-snotify/wiki/Interfaces#snotifyconfig)  
 **Description:** Toast configuration object
+
+
+_____
+All interfaces can be imported from `ng-snotify` 
