@@ -73,6 +73,11 @@
 **Default:** null  
 **Description:** Custom icon url/path.
 
+> ### backdrop?
+**Type:** `number`  
+**Default:** -1  
+**Description:** Backdrop opacity. Range - `0.0 - 1.0`. Disabled `-1` 
+
 ***
 ## SnotifyOptions
 
