@@ -1,7 +1,7 @@
 ###### NPM 5
 `npm install ng-snotify`
-###### NPM 4
-`npm install ng-snotify --save`
+###### yarn
+`yarn add ng-snotify`
 
 
 #### Import Module
