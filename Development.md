@@ -4,7 +4,6 @@
 - `npm link`
 - `cd ..`
 - `npm link ng-snotify`
-- Run component build:watch `npm run build:watch`
 - Run example app `ng serve --open`
 - open `localhost:4200` in your browser
 - go to `./src`
