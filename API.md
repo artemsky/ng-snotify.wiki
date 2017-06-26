@@ -38,7 +38,7 @@
 > Returns `SnotifyToast` object by id
 
 `remove(id?: number, remove?: boolean): void`
-> If `id` passed, emits toast remove animation, if `id` & `remove` passed, removes toast from notifications array instantly
+> If `id` passed, emits toast remove animation, if `id` & `remove` passed, removes toast from notifications array instantly. If no param passed it is the same as `clear()`
 
 `clear(): void`
 > Clear notifications array
