@@ -1,3 +1,5 @@
+# v1 Docs !important
+
 ## Welcome to the ng-snotify wiki!
 
 ![Snotify Gif](https://github.com/artemsky/ng-snotify/blob/master/example/assets/ng-snotify.gif)
