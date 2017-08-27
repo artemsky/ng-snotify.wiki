@@ -1,9 +1,14 @@
 ## Welcome to the ng-snotify wiki!
 
-![Snotify Gif](https://github.com/artemsky/ng-snotify/blob/master/example/assets/ng-snotify.gif)
+## Features
 
-### Choose what you need
-* Documentation - [here](https://github.com/artemsky/ng-snotify/tree/master/documentation)  
-* Example application source - [here](https://github.com/artemsky/ng-snotify/tree/master/example/app)  
-* Auto-Documentation - [here](https://artemsky.github.io/ng-snotify/documentation/index.html)  
-* Development - [here](https://github.com/artemsky/ng-snotify/blob/master/documentation/v2/development.md)
+- 9 types of toast notifications (async, confirm, prompt and more...)
+- Ability to create toasts in different positions at the same time
+- Many config options (icons, backdrop, timeout, position and much more)
+- Custom fully controlled styling including animations
+- Repository includes 3 different styles. So you can use on of them, or create your own.
+- Callbacks
+- Custom HTML
+- 5.3KB minified and gzipped
+
+![Snotify Gif](https://thumbs.gfycat.com/SoftGranularDalmatian-size_restricted.gif)
